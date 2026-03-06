@@ -1,0 +1,22 @@
+{
+    "testId": "35c60ecb-bdb0-478c-b8cf-59d4063f0d9e",
+    "name": "Ai Accessibility Storyboard",
+    "version": "1.0.0",
+    "manifestVersion": 2,
+    "requirements": {
+        "apps": [
+            {
+                "name": "Express",
+                "apiVersion": 1
+            }
+        ]
+    },
+    "entryPoints": [
+        {
+            "type": "panel",
+            "id": "panel1",
+            "main": "index.html",
+            "documentSandbox": "code.js"
+        }
+    ]
+}
